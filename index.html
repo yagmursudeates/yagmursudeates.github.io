@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yui Games</title>
+<meta name="description" content="Yui Games – küçük molalar için mobil oyunlar.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:48px 24px;gap:40px;text-align:center;color:#fff;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:radial-gradient(circle at 50% 40%,#2e2862 0%,#1a1840 50%,#0f0e26 100%) fixed;
+  }
+  .logo{width:min(220px,55vw);height:auto}
+  .tagline{margin:0;font-size:18px;color:#c9b6ff;letter-spacing:.5px}
+  .game{display:flex;align-items:center;gap:16px;padding:14px 22px 14px 14px;border-radius:20px;
+    background:rgba(255,255,255,.07);border:1px solid rgba(201,182,255,.25);color:#fff;text-decoration:none;
+    transition:background .2s}
+  .game:hover,.game:focus-visible{background:rgba(255,255,255,.13)}
+  .game img{width:64px;height:64px;border-radius:14px}
+  .game span{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+  .game b{font-size:18px}
+  .game small{font-size:14px;color:#c9b6ff}
+  footer{font-size:14px;color:#a9a3c9;display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+  footer a{color:#c9b6ff;text-decoration:none}
+  footer a:hover{color:#fff;text-decoration:underline}
+</style>
+</head>
+<body>
+  <main style="display:flex;flex-direction:column;align-items:center;gap:20px">
+    <h1 style="margin:0"><img class="logo" src="assets/yui-logo.png" alt="Yui Games" width="440" height="392"></h1>
+    <p class="tagline">Küçük molalar için mobil oyunlar</p>
+  </main>
+  <a class="game" href="https://play.google.com/store/apps/details?id=yuigames.magnetshift">
+    <img src="assets/magnet-shift-icon.png" alt="" width="64" height="64">
+    <span><b>Magnet Shift</b><small>Google Play'de indir</small></span>
+  </a>
+  <footer>
+    <a href="mailto:yui.games.dev@gmail.com">yui.games.dev@gmail.com</a>
+    <a href="https://yagmursudeates.github.io/magnet-shift-privacy/">Gizlilik Politikası</a>
+    <span>© 2026 Yui Games</span>
+  </footer>
+</body>
+</html>
